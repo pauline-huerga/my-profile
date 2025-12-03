@@ -1,0 +1,90 @@
+index.css
+
+img { 
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 30px;
+  object-fit: cover;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+body { font-family: "Roboto", sans-serif;
+	   background-color: #ABE0F0;
+	   font-size : 17px;
+ 	   line-height: 1.4;
+}
+
+div  { 
+	background-color: rgb(255,255,255);
+  	width: 800px;
+  	max-width: 90%;
+  	margin: 40px auto;        
+  	padding: 30px;         
+  	border-radius: 12px;     
+  	box-shadow: 0 10px 30px rgba(0,0,0,.1); 
+  	border-left: 4px solid #ABE0F0;
+    text-align: center;
+  	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+	 font-size : 35px;
+	 font-family:"Story script", sans-serif; 
+}
+
+h2 {
+	 font-size : 25px;
+	 font-family:"Story script", sans-serif; 
+}
+
+#Photo { 
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 30px;
+  object-fit: cover;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+ul {
+	text-align: justify;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.btn-linkedin {
+  display: inline-block;
+  background-color: #ABE0F0; 
+  color: #ffffff;           
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-linkedin i {
+  margin-right: 4px;       
+}
+
+.btn-linkedin:hover {
+	color: #4A70A9;
+	transform: translateY(-2px);  
+  	box-shadow: 0 8px 25px rgba(0,0,0,0.12); 
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+	}	
+}
